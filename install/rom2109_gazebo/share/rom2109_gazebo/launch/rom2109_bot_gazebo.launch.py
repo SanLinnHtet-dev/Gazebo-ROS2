@@ -1,0 +1,1 @@
+/home/acer/ros2/gazebo_ws/src/rom2109_gazebo/launch/rom2109_bot_gazebo.launch.py

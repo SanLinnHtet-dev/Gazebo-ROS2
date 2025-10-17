@@ -1,0 +1,1 @@
+/home/acer/rom2109_simulation-humble/rom2109_gazebo/build/rom2109_gazebo/ament_cmake_environment_hooks/local_setup.sh

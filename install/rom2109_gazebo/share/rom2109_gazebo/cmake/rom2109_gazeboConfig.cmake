@@ -1,0 +1,1 @@
+/home/acer/ros2/gazebo_ws/build/rom2109_gazebo/ament_cmake_core/rom2109_gazeboConfig.cmake
